@@ -30,12 +30,6 @@ View open positions across **Bybit, Binance USDⓈ-M, BingX, OKX, Bitunix and Co
 
 ![BTCUSDT chart with volume, trend, RSI, volatility and a sample position](media/analysis.png)
 
-## Explore Signals in beta
-
-Compare momentum and break-of-structure setups in simulation. The scanner can track both strategies. It does not place live orders on its own.
-
-![Beta signal scanner with momentum and break-of-structure filters](media/signals.png)
-
 ## Install and update
 
 1. Open the [latest release](https://github.com/zokuura/tochka-vhoda-releases/releases/latest) and download the file ending in `-Setup.exe`. The two JSON-related files are for the built-in updater.
