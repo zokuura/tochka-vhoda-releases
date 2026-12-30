@@ -1,6 +1,8 @@
-# Tochka Vhoda
+**English** · [Русский](README.ru.md)
 
-**Copy Telegram trade signals and manage crypto positions from one Windows desktop.**
+# Tochka Vhoda · Telegram trade copier for Windows
+
+Turn a Telegram post into a trade plan with an entry, stop loss and targets. Review it in Paper mode or copy trades to one of six crypto exchanges.
 
 [Download the latest Windows installer](https://github.com/zokuura/tochka-vhoda-releases/releases/latest) · [All releases](https://github.com/zokuura/tochka-vhoda-releases/releases) · [Telegram channel](https://t.me/entrysystem)
 
@@ -9,6 +11,20 @@ Choose the **Setup.exe** file under **Assets**. Each release includes the full a
 ![Tochka Vhoda with Telegram channels, exchange connections and open positions](media/overview.png)
 
 The application is currently in Russian. These screenshots show the 1.22.6 interface translated into English for this overview. All accounts, prices and trades shown are examples.
+
+## Try a sample signal
+
+Open a channel’s copy settings, choose **Test signal parsing** (Проверить разбор сигнала) and paste this example. The preview does not require an exchange connection.
+
+```text
+BTCUSDT LONG
+Entry: 64000
+SL: 63200
+TP1: 65600
+TP2: 66400
+```
+
+This is fictional test data. Use it only in the parser preview.
 
 ## Copy trades from Telegram
 
@@ -39,5 +55,7 @@ View open positions across **Bybit, Binance USDⓈ-M, BingX, OKX, Bitunix and Co
 The built-in updater checks the Ed25519 signature of the release manifest, the installer version, file size and SHA-256 digest. The installer itself does not have a Windows publisher certificate. Windows may show an unknown publisher warning.
 
 **Trading involves risk.** A copied order can fill at a different price or fail to execute. Check orders and protective stops on your exchange. Simulations do not predict live results.
+
+If the terminal helps you, star this repository or share [the product page](https://github.com/zokuura/tochka-vhoda-releases) with someone who uses Telegram signals.
 
 This repository contains public releases and product previews. Application source code is maintained separately.
